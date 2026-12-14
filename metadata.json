@@ -1,0 +1,6 @@
+{
+  "name": "Predator",
+  "description": "Elite Cybersecurity Expert & Ethical Hacking Command Center with Live Audio link, security scanner, and offensive defense briefings.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
